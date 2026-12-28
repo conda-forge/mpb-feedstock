@@ -1,4 +1,4 @@
-{% set version = "1.12.0" %}
+{% set version = "1.12.1" %}
 {% set buildnumber = 5 %}
 
 # recipe-lint fails if mpi is undefined
@@ -14,7 +14,7 @@ package:
 
 source:
   url: https://github.com/NanoComp/mpb/releases/download/v{{ version }}/mpb-{{ version }}.tar.gz
-  sha256: 8d2b206254b217f66a53c1ad20cc0c369b93b0e71ee671d68e333a583eaaeda4
+  sha256: 1e8b7eaaca7e774ff4696887db1342004ed803354ed4bdfa08d3ced1aa53a678
 
 build:
   number: {{ buildnumber }}
